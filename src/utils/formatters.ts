@@ -38,7 +38,7 @@ export function formatCop(amount: number): string {
 }
 
 export function buildWhatsAppUrl(phone: string, message: string): string {
-  const cleanPhone = String(phone || '').replace(/\D/g, '') || '573004829104';
+  const cleanPhone = String(phone || '').replace(/\D/g, '') || '573208417781';
   const encoded = encodeURIComponent(message.trim());
   return `https://wa.me/${cleanPhone}?text=${encoded}`;
 }

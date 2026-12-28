@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AdminPage } from './components/AdminPage';
+import { AssistantWidget } from './components/AssistantWidget';
 import { BespokeSection } from './components/BespokeSection';
 import { CatalogSection, type CatalogFilter } from './components/CatalogSection';
 import { Footer } from './components/Footer';
@@ -157,6 +158,11 @@ export function App() {
         piece={selectedPiece}
         marca={catalogo.marca}
         onClose={() => setSelectedPiece(null)}
+      />
+
+      <AssistantWidget
+        catalogo={catalogo}
+        onSelectPiece={setSelectedPiece}
       />
     </>
   );

@@ -31,6 +31,18 @@ npm run dev
 npm run build
 ```
 
+## Asistente automático y WhatsApp
+- El número de WhatsApp activo (`+57 320 841 7781`, guardado como `573208417781`) se configura en `src/data/catalogo.json` (`marca.whatsappNumero`) o desde `/admin` → **Marca, WhatsApp y textos**.
+- El sitio incluye un asistente flotante (`src/components/AssistantWidget.tsx`) que responde en tiempo real usando el catálogo vivo (disponibilidad en COP, Chivor/Coscuez, tratamiento F1, certificado geológico respectivo, rifas tipo Lotería de Boyacá, envíos y piezas a medida) y transfiere la conversación directo a WhatsApp.
+
+## Control financiero en Microsoft Excel
+Para generar o actualizar la plantilla financiera privada (`finanzas/Pura-Gema-Control-Financiero.xlsx`, excluida del repositorio público mediante `.gitignore`):
+```bash
+pip install openpyxl
+python3 scripts/generar-excel-financiero.py
+```
+Incluye hojas conectadas por fórmulas (`Resumen`, `Inventario`, `Ventas`, `Gastos`, `Rifas` y `WhatsApp y Guia` con plantillas listas para copiar en WhatsApp Business).
+
 ## Despliegue en Vercel o Netlify
 El repositorio incluye `vercel.json` y `netlify.toml` con reescritura SPA (`/* -> /index.html`) para que `/admin` funcione al recargar la página.
 

@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private financial workbooks (generate locally with scripts/generar-excel-financiero.py)
+finanzas/*.xlsx
+
