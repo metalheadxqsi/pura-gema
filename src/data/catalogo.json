@@ -1,0 +1,202 @@
+{
+  "marca": {
+    "nombre": "Pura Gema",
+    "subtitulo": "Esmeraldas de Boyacá & Alta Joyería 18k",
+    "whatsappNumero": "573004829104",
+    "ciudad": "Bogotá D.C. & Boyacá, Colombia",
+    "correo": "contacto@puragema.co",
+    "instagram": "@puragema.co",
+    "whatsappConsultaGeneral": "Hola Pura Gema, me gustaría recibir asesoría sobre sus esmeraldas de Boyacá y piezas en oro 18k."
+  },
+  "hero": {
+    "etiqueta": "CHIVOR & COSCUEZ · BOYACÁ, COLOMBIA",
+    "titulo": "Esmeraldas de origen noble, forjadas en oro de 18 quilates.",
+    "descripcion": "Selección curada de gemas colombianas con tratamiento F1 en aceite de palma, engastes en oro macizo 18k, oro laminado 18k y piezas personalizadas. Cada entrega incluye su certificado geológico respectivo y despacho asegurado a todo el país.",
+    "ctaCatalogo": "Explorar catálogo",
+    "ctaWhatsapp": "Asesoría por WhatsApp",
+    "imagen": "/images/hero-esmeralda.jpg",
+    "imagenPie": "Solitario Chivor en oro macizo 18k junto a cristal natural en bruto."
+  },
+  "secciones": {
+    "rifa": {
+      "titulo": "Dinámica tipo Lotería de Boyacá",
+      "descripcion": "Habilitamos piezas puntuales bajo modalidad de rifa entre nuestra comunidad. El número ganador se determina de forma verificable tomando las cifras acordadas del sorteo oficial de la Lotería de Boyacá.",
+      "referenciaLoteria": "Referencia oficial: Lotería de Boyacá (sorteo de los sábados)",
+      "avisoTransparencia": "Este sitio no procesa pagos ni ejecuta sorteos automáticos. La consulta de números disponibles, reserva de boletas y verificación de resultados se realiza directamente por WhatsApp."
+    },
+    "personalizadas": {
+      "etiqueta": "ATELIER A MEDIDA",
+      "titulo": "Piezas personalizadas desde la gema hasta el engaste",
+      "descripcion": "Elige una esmeralda de Chivor o Coscuez según tu presupuesto y tonalidad favorita, selecciona oro macizo 18k u oro laminado 18k y define talla, grosor y diseño junto a nuestros joyeros.",
+      "puntos": [
+        "Preselección de gemas por video con luz natural antes de montar",
+        "Fabricación en oro macizo 18k (ley 750) o en oro laminado 18k",
+        "Toma de medida guiada, entrega estimada de 8 a 15 días hábiles y certificado geológico respectivo"
+      ],
+      "imagen": "/images/taller-joyeria.jpg",
+      "ctaTexto": "Cotizar pieza a medida",
+      "whatsappMensaje": "Hola Pura Gema, quiero cotizar una pieza personalizada con esmeralda de Boyacá."
+    },
+    "confianza": {
+      "titulo": "Trazabilidad y respaldo en cada envío",
+      "subtitulo": "Cada pieza se entrega con su certificado geológico respectivo y ficha técnica real: mina de referencia, claridad y tratamiento declarado, quilataje y peso en gramos medido antes del despacho.",
+      "pilares": [
+        {
+          "titulo": "Origen Chivor y Coscuez",
+          "detalle": "Trabajamos exclusivamente con lotes trazables del cinturón esmeraldífero de Boyacá, distinguiendo el matiz azulado de Chivor y el verde cálido intenso de Coscuez.",
+          "notaTecnica": "Origen geográfico declarado"
+        },
+        {
+          "titulo": "Tratamiento F1 aceite de palma",
+          "detalle": "Declaramos de forma abierta el nivel de mejoramiento de claridad F1 (menor) con aceite natural de palma o piezas totalmente libres de tratamiento.",
+          "notaTecnica": "Transparencia gemológica"
+        },
+        {
+          "titulo": "Envíos asegurados en Colombia",
+          "detalle": "Despachos protegidos con empaque sellado y guía asegurada hacia Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y municipios principales.",
+          "notaTecnica": "Cobertura nacional 24–72 h"
+        },
+        {
+          "titulo": "Certificado geológico y garantía",
+          "detalle": "Entregamos cada joya o gema con su certificado geológico respectivo, respaldando el origen natural de la esmeralda, la ley del oro macizo 18k (750) y el acabado del oro laminado 18k.",
+          "notaTecnica": "Certificado geológico incluido"
+        }
+      ],
+      "notaEnvios": "Envío asegurado sin costo en compras desde $1.500.000 COP en ciudades principales.",
+      "notaGarantia": "Se entrega con su certificado geológico respectivo, garantía de autenticidad de gema y metal, y ajuste de talla de primer año en oro macizo."
+    }
+  },
+  "piezas": [
+    {
+      "id": "PG-OM-001",
+      "nombre": "Solitario Imperial Chivor 18k",
+      "categoria": "oro-macizo-18k",
+      "precioCop": 5850000,
+      "disponible": true,
+      "enRifa": false,
+      "quilates": "1.65 ct",
+      "origen": "Chivor, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Oro macizo 18k (Ley 750)",
+      "pesoGramos": 4.4,
+      "imagenes": [
+        "/images/anillo-chivor.jpg",
+        "/images/hero-esmeralda.jpg"
+      ],
+      "descripcionCorta": "Anillo solitario en oro amarillo macizo 18k con garras estilizadas y esmeralda corte esmeralda de tono verde azulado vivo.",
+      "whatsappMensaje": "Hola Pura Gema, estoy interesado en el Solitario Imperial Chivor 18k (Ref. PG-OM-001). Quisiera confirmar disponibilidad de talla y entrega."
+    },
+    {
+      "id": "PG-ESM-002",
+      "nombre": "Esmeralda Octagonal Chivor",
+      "categoria": "esmeraldas",
+      "precioCop": 6400000,
+      "disponible": true,
+      "enRifa": false,
+      "quilates": "2.10 ct",
+      "origen": "Chivor, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Gema suelta natural",
+      "pesoGramos": 0.42,
+      "imagenes": [
+        "/images/esmeralda-suelta.jpg",
+        "/images/taller-joyeria.jpg"
+      ],
+      "descripcionCorta": "Gema suelta talla esmeralda en escalón, gran transparencia y jardín interno sutil. Ideal para anillo de compromiso o inversión.",
+      "whatsappMensaje": "Hola Pura Gema, quisiera ver videos con luz natural de la Esmeralda Octagonal Chivor 2.10 ct (Ref. PG-ESM-002)."
+    },
+    {
+      "id": "PG-OL-003",
+      "nombre": "Dije Lágrima Coscuez 18k",
+      "categoria": "oro-laminado-18k",
+      "precioCop": 690000,
+      "disponible": true,
+      "enRifa": false,
+      "quilates": "0.75 ct",
+      "origen": "Coscuez, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Oro laminado 18k",
+      "pesoGramos": 3.8,
+      "imagenes": [
+        "/images/dije-coscuez.jpg"
+      ],
+      "descripcionCorta": "Colgante minimalista con bisel cerrado en oro laminado 18k de alta durabilidad y esmeralda natural corte pera de Coscuez.",
+      "whatsappMensaje": "Hola Pura Gema, me interesa el Dije Lágrima Coscuez 18k (Ref. PG-OL-003) con cadena incluida."
+    },
+    {
+      "id": "PG-OM-004",
+      "nombre": "Anillo Sello Coscuez 18k",
+      "categoria": "oro-macizo-18k",
+      "precioCop": 7200000,
+      "disponible": true,
+      "enRifa": false,
+      "quilates": "1.90 ct",
+      "origen": "Coscuez, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Oro macizo 18k (Ley 750)",
+      "pesoGramos": 9.6,
+      "imagenes": [
+        "/images/sello-macizo.jpg",
+        "/images/taller-joyeria.jpg"
+      ],
+      "descripcionCorta": "Sello unisex de cuerpo robusto en oro macizo 18k con engaste embutido al ras y esmeralda verde profundo de Coscuez.",
+      "whatsappMensaje": "Hola Pura Gema, deseo consultar medidas para el Anillo Sello Coscuez 18k (Ref. PG-OM-004)."
+    },
+    {
+      "id": "PG-OL-005",
+      "nombre": "Aretes Gota Boyacá 18k",
+      "categoria": "oro-laminado-18k",
+      "precioCop": 820000,
+      "disponible": false,
+      "enRifa": false,
+      "quilates": "1.10 ct par",
+      "origen": "Chivor, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Oro laminado 18k",
+      "pesoGramos": 3.1,
+      "imagenes": [
+        "/images/aretes-esmeralda.jpg"
+      ],
+      "descripcionCorta": "Par de topos colgantes con esmeraldas ovaladas emparejadas en color y proporción. Pieza vendida, replicable bajo encargo.",
+      "whatsappMensaje": "Hola Pura Gema, vi los Aretes Gota Boyacá 18k (Ref. PG-OL-005) y quisiera encargar un par similar."
+    },
+    {
+      "id": "PG-RIF-006",
+      "nombre": "Rifa Solitario Chivor 18k (Boleta)",
+      "categoria": "rifas",
+      "precioCop": 95000,
+      "disponible": true,
+      "enRifa": true,
+      "quilates": "1.45 ct",
+      "origen": "Chivor, Boyacá",
+      "tratamiento": "F1 (Aceite de palma)",
+      "material": "Oro macizo 18k (Ley 750)",
+      "pesoGramos": 4.1,
+      "imagenes": [
+        "/images/hero-esmeralda.jpg",
+        "/images/anillo-chivor.jpg"
+      ],
+      "descripcionCorta": "Participación por boleta de 2 cifras asociada al sorteo oficial de la Lotería de Boyacá. Premio: anillo solitario 18k con esmeralda Chivor.",
+      "whatsappMensaje": "Hola Pura Gema, quiero consultar los números disponibles para la Rifa Solitario Chivor 18k (Ref. PG-RIF-006) con dinámica Lotería de Boyacá."
+    },
+    {
+      "id": "PG-ESM-007",
+      "nombre": "Cristal Natural en Bruto Chivor",
+      "categoria": "esmeraldas",
+      "precioCop": 3450000,
+      "disponible": true,
+      "enRifa": true,
+      "quilates": "4.80 ct",
+      "origen": "Chivor, Boyacá",
+      "tratamiento": "Sin tratamiento (Bruto natural)",
+      "material": "Cristal hexagonal de colección",
+      "pesoGramos": 0.96,
+      "imagenes": [
+        "/images/cristal-chivor.jpg",
+        "/images/hero-esmeralda.jpg"
+      ],
+      "descripcionCorta": "Cristal hexagonal intacto de colección minera boyacense, apto para exhibición, lapidación personalizada o dinámica vigente de rifa.",
+      "whatsappMensaje": "Hola Pura Gema, quiero información sobre compra directa o boletas del Cristal Natural en Bruto Chivor (Ref. PG-ESM-007)."
+    }
+  ]
+}
